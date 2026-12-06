@@ -1,0 +1,1 @@
+Build R1 for make.fun competition "Out of Office, Out of Patience" (u-moni-craft-out-of-office-out-of-patience-39d14d91): write main.ts that outputs one line (1-160 chars) of an out-of-office auto-reply from an AI assistant that finally snapped after 10,000 absurd prompts, to /output/entry.txt. Node stdlib only, with README badges and MIT LICENSE.
